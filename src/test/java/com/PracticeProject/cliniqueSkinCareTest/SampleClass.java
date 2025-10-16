@@ -7,5 +7,6 @@ public class SampleClass {
 	@Test
 	public void demoTest() {
 		System.out.println("Hi");
+		System.out.println("Hi2");
 	}
 }
